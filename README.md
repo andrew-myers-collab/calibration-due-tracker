@@ -1,5 +1,7 @@
 # calibration-due-tracker
 
+[![ci](https://github.com/andrew-myers-collab/calibration-due-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/calibration-due-tracker/actions/workflows/ci.yml)
+
 Measuring equipment must be calibrated at set intervals, and a missed due date is easy to miss in a spreadsheet. `caltrack` reads an equipment register and an optional calibration history, computes each due date with per-asset grace days, and reports what is overdue, in grace, or due soon. It also checks the register for bad dates, duplicates, and failed calibrations that stay in service. Python 3, standard library only.
 
 ## Quick start
