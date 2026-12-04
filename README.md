@@ -105,3 +105,7 @@ Source of the idea: ISO 13485:2016 clause 7.6 (control of monitoring and measuri
 - Dates must fall between 1900 and 2100.
 
 All data in this repository is synthetic. Asset ids, certificates, and roles are fake.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
